@@ -1,0 +1,2 @@
+# TMDB Setup
+Create a TMDB account and request an API Read Access Token or API key. In CineTrack open Settings and paste the key/token. Search and refresh need internet. A key embedded in a client-side application is extractable; do not use a secret with privileged server permissions and do not commit it to source control. Required attribution: “This product uses the TMDB API but is not endorsed or certified by TMDB.”

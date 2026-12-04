@@ -1,0 +1,2 @@
+# Android Build Notes
+CineTrack uses Capacitor 6. From the project root run `npm install`, `npm run build`, then `npx cap add android` once and `npx cap sync android` after web changes. Build requires JDK 17, Android SDK and Gradle. Use Android Studio or a configured CI runner. This repository includes the Capacitor config and Local Notifications plugin integration, but no generated Android platform directory or verified APK.
